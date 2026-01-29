@@ -1,0 +1,38 @@
+#creation de la fonction calcul_moyenne(liste_notes)
+def calcul_moyenne(liste_notes):
+    somme =sum(liste_notes)
+    nombre_notes = len(liste_notes)
+    moyenne_notes = somme / nombre_notes
+    return moyenne_notes
+
+#creation de la fonction mention(moyenne)
+def mention(moyenne):
+    if moyenne >= 14:
+        return "mention tres bien"
+    elif moyenne >=12:
+        return "mention bien"
+    elif moyenne >=10:
+        return "mention passable"
+    else:
+        return "AJOURNE"
+    
+ #teste avec plusieurs listes de notes
+liste1 = [15, 14, 16, 18, 12]
+moyenne1 = calcul_moyenne(liste_notes=liste1)
+mention1 = mention(moyenne=moyenne1)
+print("pour la liste des notes", liste1, "la moyenne est", moyenne1, "et la mention est", mention1)
+
+liste2 = [8, 9, 10, 11, 12]
+moyenne2 = calcul_moyenne(liste_notes=liste2)
+mention2 = mention(moyenne=moyenne2)
+print("pour la liste des notes", liste2, "la moyenne est", moyenne2, "et la mention est", mention2)
+
+liste3 = [13, 14, 15, 16, 17]
+moyenne3 = calcul_moyenne(liste_notes=liste3)
+mention3 = mention(moyenne=moyenne3)
+print("pour la liste des notes", liste3, "la moyenne est", moyenne3, "et la mention est", mention3)
+
+liste4 = [5, 6, 7, 8, 9]
+moyenne4 = calcul_moyenne(liste_notes=liste4)
+mention4 = mention(moyenne=moyenne4)
+print("pour la liste des notes", liste4, "la moyenne est", moyenne4, "et la mention est", mention4)

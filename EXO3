@@ -1,0 +1,26 @@
+#creatin de la liste des etudiants
+Etudiants = [
+    {"nom": "kodjo", "age": 20, "moyenne": 13.5},
+    {"nom": "rahim", "age": 17, "moyenne": 9.5},
+    {"nom": "charlotte", "age": 19, "moyenne": 15.0},
+    {"nom": "Diane", "age": 18, "moyenne": 11.0},
+    {"nom": "amine", "age": 16, "moyenne": 8.0},
+]
+print("liste des etudiants:")
+for etudiant in Etudiants:
+    print(f"{etudiant["nom"]}, {etudiant["age"]}ans, Moyenne: {etudiant['moyenne']}")
+
+    #Afficher les etudiants Admis
+print("\nListe des etudiants admis:")
+for etudiant in Etudiants:
+    if etudiant["moyenne"] >= 10:
+        print(f"{etudiant['nom']} avec une moyenne de {etudiant['moyenne']}")
+
+    #calcule de moyenne generale de la classe
+somme_moyennes = 0
+for etudiant in Etudiants:
+    somme_moyennes += etudiant["moyenne"]
+
+    nombre_etudiants = len(Etudiants)
+moyenne_generale = somme_moyennes / nombre_etudiants
+print(f"\nMoyenne generale de la classe: {moyenne_generale}")

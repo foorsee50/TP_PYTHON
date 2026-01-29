@@ -1,0 +1,23 @@
+#creation d'un fichier notes.txt contenant des notes
+with open("notes.txt", "w") as fichier:
+    fichier.write("15\n")
+    fichier.write("12\n")
+    fichier.write("9\n")
+    fichier.write("18\n")
+    fichier.write("14\n")
+
+#lire les fiches et calculer la moyenne 
+with open("notes.txt", "r") as fichier:
+    lignes = fichier.readlines()
+    notes = [int(ligne.strip()) for ligne in lignes]
+    moyenne = sum(notes) / len(notes)
+    print("La moyenne des notes est:", moyenne)
+
+#ecrire le resultat dans un ficchier resultat.txt
+with open("resultat.txt", "w") as fichier_resultat:
+    fichier_resultat.write(f"La moyenne des notes est: {moyenne}\n")
+    if moyenne >= 10:
+        fichier_resultat.write("Resultat: Admis\n")
+    else:
+        fichier_resultat.write("Resultat: Ajourné\n")
+        

@@ -1,0 +1,2 @@
+La moyenne des notes est: 13.6
+Resultat: Admis

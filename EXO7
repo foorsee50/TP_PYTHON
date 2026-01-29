@@ -1,0 +1,32 @@
+#creation d'une classe Etudiant
+class Etudiant:
+    def __init__(self, nom, age, moyenne):
+        self.nom = nom
+        self.age = age
+        self.moyenne = moyenne
+
+    def est_admis(self):
+        return self.moyenne >= 10
+
+    def afficher_info(self):
+        statut = "Admis" if self.est_admis() else "Ajourné"
+        print(f"Nom: {self.nom}, Age: {self.age}, Moyenne: {self.moyenne}, Statut: {statut}")
+
+#attributs: nom, matricule, notes
+etudiant1 = Etudiant("alice", 20, 14.5)
+etudiant2 = Etudiant("freze", 19, 9.0)
+etudiant3 = Etudiant("juliette", 21, 11.0)
+etudiant4 = Etudiant("julienne", 18, 16.0)
+
+#methode: calculer la moyenne, afficher les informations
+etudiant1.afficher_info()
+etudiant2.afficher_info()   
+etudiant3.afficher_info()
+etudiant4.afficher_info()
+etudiants = [etudiant1, etudiant2, etudiant3, etudiant4]
+somme_moyennes = sum(etudiant.moyenne for etudiant in etudiants)
+moyenne_generale = somme_moyennes / len(etudiants)
+print(f"Moyenne generale de la classe: {moyenne_generale}")
+
+
+        

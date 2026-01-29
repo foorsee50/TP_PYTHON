@@ -1,0 +1,18 @@
+#demande de phrase a l'utilisateur
+phrase = input("Veuillez entrer une phrase: ")
+
+#compter le nombre de mots dans la phrase
+mots = phrase.split()
+nombre_mots = len(mots)
+print("Le nombre de mots dans la phrase est:", nombre_mots)
+
+#trouver le mot le plus long
+mot_plus_long = max(mots, key=len)
+print("Le mot le plus long est:", mot_plus_long)
+
+#verifier si la phrase est un palindrome
+phrase_sans_espaces = phrase.replace(" ", "").lower()
+if phrase_sans_espaces == phrase_sans_espaces[::-1]:
+    print("La phrase est un palindrome.")
+else:
+    print("La phrase n'est pas un palindrome.")

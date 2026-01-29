@@ -1,0 +1,17 @@
+# demande de nom et de l'age
+nom=input("quel est votre nom ?")
+age= int(input("quel est votre age?"))
+
+#afficher si majeur ou mineur
+if age >= 18:
+    print (nom, "vous etes majeur")
+else:
+    print (nom, "vous etes mineur")
+
+#afficher les nombres paires de 1 a 100
+print("n\les mombres paires de 1 a 100")
+for nombre in range (1,101):
+    if nombre % 2 ==0:
+        print (nombre)         
+
+

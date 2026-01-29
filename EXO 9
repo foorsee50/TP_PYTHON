@@ -1,0 +1,25 @@
+#lire un fichier CSV d'employes
+import csv
+with open('employes.csv', mode ='r')as fichier_csv:
+    lecteur_csv = csv.DictReader(fichier_csv)
+    employes = [ligne for ligne in lecteur_csv]
+
+#calculer le salaire moyen par departement
+departements = {}
+for employe in employes:
+    dept = employe['departement']
+    salaire = float(employe['salaire'])
+    if dept not in departements:
+        departements[dept] = []
+    departements[dept].append(salaire)
+for dept, salaires in departements.items():
+    salaire_moyen = sum(salaires) / len(salaires)
+    print(f"Salaire moyen pour le departement {dept}: {salaire_moyen}")
+
+#generer un rapport textuel
+with open('rapport_salaire.txt', mode='w') as rapport:
+    for dept, salaires in departements.items():
+        salaire_moyen = sum(salaires) / len(salaires)
+        rapport.write(f"Salaire moyen pour le departement {dept}: {salaire_moyen}\n")
+print("Rapport de salaire genere dans 'rapport_salaire.txt'")
+

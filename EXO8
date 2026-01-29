@@ -1,0 +1,22 @@
+#implementation du tri a bulles
+def bubble_sort(arr):
+    n = len(arr)
+    # Parcourir tous les elements du tableau
+    for i in range(n):
+        # Derniers i elements sont deja en place
+        for j in range(0, n-i-1):
+            # Echanger si l'element trouve est plus grand que le suivant
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+
+#implementation de la recherche lineaire
+def linear_search(arr, target):
+    for i in range(len(arr)):
+        if arr[i] == target:
+            return i
+    return -1
+
+#comparer le temps d'execution avec les fonctions python
+import time
+import random
